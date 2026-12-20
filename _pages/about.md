@@ -24,7 +24,7 @@ I also co-organise the [ICARL Seminar](https://icarl.doc.ic.ac.uk/seminar-series
 
 </div>
 
-<h2>Selected Publications & Preprints</h2>
+<h2>Selected Publications</h2>
 
 {% assign selected_pubs = site.publications | where: "selected", true | sort: "weight" %}
 <div class="publication-list">
