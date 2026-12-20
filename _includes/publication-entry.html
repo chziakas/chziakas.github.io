@@ -3,12 +3,12 @@
 
 <div class="publication-entry">
   <div class="publication-title">
-    {% if publication.paperurl %}<a href="{{ publication.paperurl }}">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}
+    {% if publication.paperurl %}<a href="{{ publication.paperurl }}">{{ publication.title }}.</a>{% else %}{{ publication.title }}.{% endif %}
   </div>
   <div class="publication-authors">
-    {{ publication.authors | replace: "<b>", "<span class='publication-me'>" | replace: "</b>", "</span>" }}
+    <em>{{ publication.authors | replace: "<b>", "<span class='publication-me'>" | replace: "</b>", "</span>" }}.</em>
   </div>
   <div class="publication-venue">
-    <em>{{ publication.venue }}{% unless venue_text contains "202" %}, {{ publication.date | date: "%Y" }}{% endunless %}</em>
+    {{ publication.venue }}{% unless venue_text contains "202" %}, {{ publication.date | date: "%Y" }}{% endunless %}.
   </div>
 </div>

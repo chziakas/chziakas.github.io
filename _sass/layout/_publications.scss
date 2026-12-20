@@ -7,29 +7,29 @@
 }
 
 .publication-entry {
-  margin-bottom: 1.35rem;
+  margin-bottom: 1rem;
 }
 
 .publication-title {
-  margin-bottom: 0.2rem;
-  font-size: 1.02rem;
-  font-weight: 600;
-  line-height: 1.35;
+  color: var(--global-link-color);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
 
   a {
-    color: var(--global-text-color);
+    color: var(--global-link-color);
     text-decoration: none !important;
 
     &:hover {
-      color: var(--global-link-color);
+      color: var(--global-link-color-hover);
       text-decoration: none !important;
     }
   }
 }
 
 .publication-authors {
-  font-size: 0.92rem;
-  line-height: 1.45;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 .publication-me {
@@ -40,13 +40,11 @@
 }
 
 .publication-venue {
-  margin-top: 0.15rem;
-  color: var(--global-text-color-light);
-  font-size: 0.9rem;
-  line-height: 1.4;
+  color: var(--global-text-color);
+  font-size: 1rem;
+  line-height: 1.5;
 
   b {
-    color: var(--global-text-color);
     font-weight: 700;
   }
 }
