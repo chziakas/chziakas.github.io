@@ -9,6 +9,6 @@
     {{ publication.authors | replace: "<b>", "<span class='publication-me'>" | replace: "</b>", "</span>" }}
   </div>
   <div class="publication-venue">
-    <em>{{ venue_text }}{% unless venue_text contains "202" %}, {{ publication.date | date: "%Y" }}{% endunless %}</em>
+    <em>{{ publication.venue }}{% unless venue_text contains "202" %}, {{ publication.date | date: "%Y" }}{% endunless %}</em>
   </div>
 </div>
