@@ -1,27 +1,14 @@
 {% assign publication = include.publication %}
 {% assign venue_text = publication.venue | strip_html %}
-{% assign venue_words = venue_text | split: " " %}
-{% assign venue_badge = venue_words | first %}
-{% if publication.badge %}
-  {% assign venue_badge = publication.badge %}
-{% endif %}
 
 <div class="publication-entry">
-  <div class="publication-badge" title="{{ venue_text }}">{{ venue_badge }}</div>
-  <div class="publication-details">
-    <div class="publication-title">
-      {% if publication.paperurl %}<a href="{{ publication.paperurl }}">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}
-    </div>
-    <div class="publication-authors">
-      {{ publication.authors | replace: "<b>", "<span class='publication-me'>" | replace: "</b>", "</span>" }}
-    </div>
-    <div class="publication-venue">
-      <em>{{ venue_text }}{% unless venue_text contains "202" %}, {{ publication.date | date: "%Y" }}{% endunless %}</em>
-    </div>
-    {% if publication.paperurl %}
-    <div class="publication-actions">
-      <a class="publication-action" href="{{ publication.paperurl }}">Paper</a>
-    </div>
-    {% endif %}
+  <div class="publication-title">
+    {% if publication.paperurl %}<a href="{{ publication.paperurl }}">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}
+  </div>
+  <div class="publication-authors">
+    {{ publication.authors | replace: "<b>", "<span class='publication-me'>" | replace: "</b>", "</span>" }}
+  </div>
+  <div class="publication-venue">
+    <em>{{ venue_text }}{% unless venue_text contains "202" %}, {{ publication.date | date: "%Y" }}{% endunless %}</em>
   </div>
 </div>
