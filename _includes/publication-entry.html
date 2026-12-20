@@ -2,6 +2,9 @@
 {% assign venue_text = publication.venue | strip_html %}
 {% assign venue_words = venue_text | split: " " %}
 {% assign venue_badge = venue_words | first %}
+{% if venue_text contains "Workshop" %}
+  {% assign venue_badge = "Workshop" %}
+{% endif %}
 
 <div class="publication-entry">
   <div class="publication-badge" title="{{ venue_text }}">{{ venue_badge }}</div>
