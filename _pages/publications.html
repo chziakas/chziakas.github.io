@@ -8,13 +8,11 @@ author_profile: true
 {% include base_path %}
 
 {% assign pubs = site.publications | sort: "weight" %}
+<div class="publication-list">
 {% for post in pubs %}
-<p style="margin-bottom: 1rem;">
-{% if post.paperurl %}<a href="{{ post.paperurl }}"><b>{{ post.title }}.</b></a>{% else %}<b style="color: #52adc8;">{{ post.title }}.</b>{% endif %}<br>
-<i>{{ post.authors }}.</i><br>
-{{ post.venue }}{% unless post.venue contains "202" %}, {{ post.date | date: "%Y" }}{% endunless %}.
-</p>
+{% include publication-entry.html publication=post %}
 {% endfor %}
+</div>
 
 <p style="font-size:0.9em; margin-top:1rem;">
   For a full list of publications and preprints, please visit my <a href="https://scholar.google.com/citations?user=j8eq9HIAAAAJ">Google Scholar</a> page.

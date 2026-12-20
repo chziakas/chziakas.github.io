@@ -23,13 +23,11 @@ I also co-organise the [ICARL Seminar](https://icarl.doc.ic.ac.uk/seminar-series
 <h2>Selected Publications & Preprints</h2>
 
 {% assign selected_pubs = site.publications | where: "selected", true | sort: "weight" %}
+<div class="publication-list">
 {% for post in selected_pubs %}
-<p style="margin-bottom: 1rem;">
-{% if post.paperurl %}<a href="{{ post.paperurl }}"><b>{{ post.title }}.</b></a>{% else %}<b>{{ post.title }}.</b>{% endif %}<br>
-<i>{{ post.authors | replace: "<b>", "<span style='font-weight:600;'>" | replace: "</b>", "</span>" }}.</i><br>
-{{ post.venue }}{% unless post.venue contains "202" %}, {{ post.date | date: "%Y" }}{% endunless %}.
-</p>
+{% include publication-entry.html publication=post %}
 {% endfor %}
+</div>
 
 <p style="font-size:0.85em; margin-top:0.5rem;">
   For a full list, please visit <a href="/publications/">Publications & Preprints</a> page.
