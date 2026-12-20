@@ -15,7 +15,7 @@ I am a final-year [MSCA Doctoral Fellow](https://marie-sklodowska-curie-actions.
 
 I completed a research internship at [Microsoft Research AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) in New York, hosted by [Siddhartha Sen](https://www.microsoft.com/en-us/research/people/sidsen/) and [John Langford](https://www.microsoft.com/en-us/research/people/jcl/). Our work on [idea basins](https://arxiv.org/abs/2610.07447) in autoresearch agents was featured in the [Hugging Face Journal Club](https://www.youtube.com/watch?v=mjCzwfAA7uo). I also worked at [Microsoft AI](https://www.microsoft.com/en-us/ai) on post-training [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot) for tool use.
 
-I have collaborated with [Google DeepMind](https://deepmind.google/) on benchmarking LLMs on challenging STEM tasks and contributed to [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science). Before my PhD, I co-founded [Athina AI (YC W23)](https://www.athina.ai/), where I led the development of an LLM evaluation and observability platform.
+I have collaborated with [Google DeepMind](https://deepmind.google/) on benchmarking LLMs on challenging STEM tasks and contributed to [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science). Before my PhD, I co-founded [Athina AI (YC W23)](https://www.athina.ai/), where I led the development of the LLM evaluation and observability platform.
 
 I also co-organise the [ICARL Seminar](https://icarl.doc.ic.ac.uk/seminar-series) at Imperial and mentor at [SPAR](https://sparai.org/). Feel free to reach out if you share similar research interests or would like to collaborate.
 
